@@ -678,4 +678,4 @@ Columbia University, Zuckerman Institute.
 ## Conference Abstract
 
 Stroecker, E., Cheng, F., &amp; Kriegeskorte, N. (2026, August). _Measuring Depth Inversion in the Ames Window
-Illusion_ [Extended abstract, accepted]. 9th Annual Conference on Cognitive Computational Neuroscience, NYC, USA.
+Illusion_ [Extended abstract]. 9th Annual Conference on Cognitive Computational Neuroscience, NYC, USA.
